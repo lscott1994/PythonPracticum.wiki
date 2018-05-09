@@ -15,4 +15,4 @@ Here is a snippet of the message retrieved from the PPM file:
 ![](https://github.com/lscott1994/PythonPracticum/blob/master/FinalSubmissions/Screen%20Shot%202018-05-08%20at%2010.22.08%20PM.png)
 
 Unfortunately, the program is unsuccessful in discretely being able to encode a message into an image. When the image is saved, the colors in the picture are very different. I believe this occurs from my method in "adding" the last digit. After being unable to successfully implement the decoding, I modified my code so that instead of adding a bit to the least significant bit in the list, I actually removed the last digit from the binary number and replaced it with the bit. 
-![](PythonPracticum/FinalSubmissions/Screen Shot 2018-05-08 at 10.46.58 PM.png)
+![](https://github.com/lscott1994/PythonPracticum/blob/master/FinalSubmissions/Screen%20Shot%202018-05-08%20at%2010.46.58%20PM.png)
