@@ -6,6 +6,6 @@ BoxAvg.py is loosely based off of the box blur (which I've implemented and also 
 
 Comparision
 The two programs are very similar. Aside from from the size of the sampled image, the main differences between the two programs are how thee actual averaging is implemented. In the SamplePPM.py, I was not as efficient as I could have been. Instead of averaging horizontally, then vertically, I could have done this all in one step. This is basically what I do in the BoxAvg.py program, where it averages 5 samples at once, since I used a 2D array instead of one list (in short, it was way easier for me to 'see' what I was doing with a 2D array with 'columns' and 'row's instead of one long list).
-There are the two samples (SamplePPM's sample, then the BoxAvg sample).
+There are the two samples (SamplePPM's sample, then the BoxAvg sample). (For reference, I zoomed in on the image so they could be seen easier, they're not actually the same size).
 ![](https://github.com/lscott1994/PythonPracticum/blob/master/FinalSubmissions/Screen%20Shot%202018-05-09%20at%2012.08.11%20AM.png)
 ![](https://github.com/lscott1994/PythonPracticum/blob/master/FinalSubmissions/Screen%20Shot%202018-05-09%20at%2012.07.50%20AM.png)
