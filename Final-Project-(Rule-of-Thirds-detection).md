@@ -5,4 +5,4 @@ Once all the rectangles are drawn, the program checks to see where each object l
 To further improve my program, I will find a method to give a more definitive answer as to whether the image follows the rule of thirds or not. I would also like to improve on the object detection in my program. 
 
 ![](https://github.com/lscott1994/PythonPracticum/blob/master/FinalSubmissions/Screen%20Shot%202018-05-08%20at%2011.26.35%20PM.png)
-https://github.com/lscott1994/PythonPracticum/blob/master/FinalSubmissions/Screen%20Shot%202018-05-08%20at%2011.26.40%20PM.png
+![](https://github.com/lscott1994/PythonPracticum/blob/master/FinalSubmissions/Screen%20Shot%202018-05-08%20at%2011.26.40%20PM.png)
